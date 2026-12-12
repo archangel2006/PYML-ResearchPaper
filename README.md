@@ -34,47 +34,40 @@ The Dataset used for this project is publicly available on Kaggle – [Life Expe
 
 # METHODOLOGY OVERVIEW
 
-1. Data Exploration &amp; Preprocessing
+1. Data Exploration & Preprocessing
 2. Exploratory Data Analysis
 3. Data Encoding
-4. Feature Engineering &amp; Correlation Analysis
+4. Feature Engineering & Correlation Analysis
 5. Feature Selection
 6. Train-Test Split
 7. Feature Scaling
-8. Model Development
-9. Hyperparameter Tuning
-10. Model Evaluation
-11. Prediction
+8. Model Development & Comparison
+9. Hyperparameter Tuning & Post-Tuning Comparison
+10. Model Evaluation & Comparative Analysis
 
 ---
 
 # TOOLS/LIBRARIES 
 
-- Pandas, numpy – data handling
-- Matplotlib, seaborn, plotly – visualization
-- Sklearn – ML models &amp; metrics
-- XGboost – primary regression model
-- Google collab/ jupyter notebook – development environment
-
+- Pandas, NumPy – data handling and numerical analysis
+- Matplotlib, Seaborn, Plotly – visualization and exploratory analysis
+- Scikit-learn – ML models, preprocessing, and evaluation metrics
+- XGBoost – gradient-boosted regression model
+- Google Colab / Jupyter Notebook – development environment
 --- 
 
 # EXPECTED OUTCOMES 
 
-- Insights into key factors that most influence life expectancy across different
-development status.
-- A visual and interpretable analysis showing how socio-economic and health indicators
-affect longevity in different country groups.
-- A performance comparison across difference ML models.
-- A trained and validated ML model with good accuracy, that can reliably predict life
-expectancy.
+- Clearer insight into how socio-economic, demographic, and health indicators relate to life expectancy across developed and developing countries.
+- A comparative view of factor importance and patterns between developed and developing contexts rather than relying on a single accuracy score alone.
+- Side-by-side evaluation across models using metrics such as RMSE, MAE, and R², including how tuning and feature relationships behave toward the end of the study.
+- Structured documentation supporting the paper: *Predicting Life Expectancy Using Machine Learning : A Comparative Approach Between Developed And Developing Countries*.
 
 ---
 
 # CONCLUSION
-The project is expected to demonstrate potential of machine learning in global health research by
-predicting life expectancy and identifying major contributing factors. It will also highlight differences in
-feature impact between developed and developing countries, offering valuable insights for healthcare
-planning.
+
+This study examines life expectancy across developed and developing countries through a comparative machine learning lens, looking at factor patterns, model comparisons, and differences between country groups to inform thoughtful discussion around global health and development.
 
 ---
 
